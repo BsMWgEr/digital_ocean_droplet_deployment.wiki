@@ -44,7 +44,7 @@ root    ALL=(ALL:ALL) ALL
 
 #includedir /etc/sudoers.d
 
-YOUR_USERNAME_HERE ALL=(ALL) NOPASSWD: ALL```
+YOUR_USERNAME_HERE ALL=(ALL) NOPASSWD: ALL
 
 
 
