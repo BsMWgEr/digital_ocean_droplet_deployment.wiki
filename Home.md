@@ -1,1 +1,3 @@
-Welcome to the digital_ocean_droplet_deployment wiki!
+This is wiki is in pre-alpha stage. 
+
+
